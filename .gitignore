@@ -9,3 +9,9 @@ build/
 # Misc
 *.log
 .DS_Store
+
+# local planning notes
+.planning/
+CLAUDE.md
+.claude/
+tasks/*.md
